@@ -1,2 +1,17 @@
 .env
 storage/
+.env.local
+.env.*.local
+
+vendor/
+node_modules/
+
+.vscode/
+.idea/
+
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+*.log
+*.cache
