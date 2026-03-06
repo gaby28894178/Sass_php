@@ -1,0 +1,161 @@
+body {
+  min-height: 100vh;
+}
+
+.app-navbar-inner {
+  padding-left: 12%;
+  padding-right: 12%;
+}
+
+.app-navbar .navbar-brand {
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-right: 0;
+  line-height: 1.05;
+}
+
+.table.table-nowrap td,
+.table.table-nowrap th {
+  white-space: nowrap;
+}
+
+.sidebar-panel {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+}
+
+.sidebar-meta {
+  padding: 0.25rem 0.25rem 0.5rem;
+}
+
+.sidebar-nav {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.sidebar-nav .list-group-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0.75rem 0.75rem;
+}
+
+.sidebar-nav .list-group-item:first-child {
+  border-top: 0;
+}
+
+.sidebar-nav .list-group-item .nav-icon {
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.6rem;
+  background: rgba(13, 110, 253, 0.08);
+  color: #0d6efd;
+  flex: 0 0 auto;
+}
+
+.sidebar-nav .list-group-item.active .nav-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.sidebar-nav .list-group-item.active {
+  background: #0d6efd;
+}
+
+.sidebar-nav .list-group-item:hover:not(.active) {
+  background: rgba(13, 110, 253, 0.06);
+}
+
+.dash-clock {
+  background: #000;
+  color: #00ff66;
+}
+
+.dash-clock-time {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 2.1rem;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+}
+
+.dash-clock-date {
+  opacity: 0.8;
+  font-size: 0.85rem;
+}
+
+#historyTabList .table td,
+#historyTabList .table th,
+#analisisList .table td,
+#analisisList .table th {
+  font-size: 0.78rem;
+  line-height: 1.15;
+  padding: 0.25rem 0.35rem;
+}
+
+@media (max-width: 991.98px) {
+  #historyTabList .table td,
+  #historyTabList .table th,
+  #analisisList .table td,
+  #analisisList .table th {
+    font-size: 0.72rem;
+    line-height: 1.12;
+  }
+
+  .table-responsive > .table thead {
+    display: none;
+  }
+
+  .table-responsive > .table tbody tr {
+    display: block;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 0.75rem;
+    padding: 0.6rem 0.75rem;
+    margin-bottom: 0.75rem;
+    background: #fff;
+  }
+
+  .table-responsive > .table tbody td {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.25rem 0;
+    border: 0;
+    white-space: normal;
+  }
+
+  .table-responsive > .table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #6c757d;
+    flex: 0 0 auto;
+  }
+
+  .table-responsive > .table tbody td[data-label="Acciones"] {
+    justify-content: flex-end;
+  }
+
+  .table-responsive > .table tbody td[data-label="Acciones"]::before {
+    display: none;
+  }
+
+  .table-responsive > .table tbody td[colspan] {
+    display: block;
+  }
+
+  .table-responsive > .table tbody td[colspan]::before {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  #sidebar.offcanvas-lg {
+    width: 100vw;
+  }
+}
